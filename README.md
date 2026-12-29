@@ -7,16 +7,15 @@
 
 <img align="right" width="380" alt="developer at work" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
-I'm a **Full Stack Developer** based in **Rabat, Morocco**, currently building web
-applications at **INOVAT** with Laravel, Next.js and Spring Boot.
+I'm a **passionate and creative Full Stack web developer** based in
+**Rabat, Morocco**, always curious to learn new technologies.
 
-I come from a management & economics background, and I'm now pursuing a
-**Master's in Digital Finance & Artificial Intelligence (FinAI)** at **ENSIAS**,
-where I combine software engineering with finance and AI.
+I love turning ideas into clean, secure and useful applications — from the
+database and the REST API all the way to the user interface.
 
-- 🔭 Building secure REST APIs with **Spring Boot & Spring Security**
-- ⚛️ Crafting dashboards and interfaces with **React, Next.js & TypeScript**
-- 🐳 Shipping with **Docker, Jenkins & SonarQube**, in Agile/Scrum teams
+- 🔭 I build secure REST APIs with **Spring Boot & Spring Security**
+- ⚛️ I craft dashboards and interfaces with **React, Next.js & TypeScript**
+- 🐳 I ship with **Docker, Jenkins & SonarQube**, in Agile/Scrum teams
 - 🌱 Currently learning: **AI applied to finance**
 - 📫 Let's talk: [terguisalma496@gmail.com](mailto:terguisalma496@gmail.com)
 
