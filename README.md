@@ -5,7 +5,9 @@
 <a href="mailto:terguisalma496@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 <img src="https://komarev.com/ghpvc/?username=salma-krm&label=Visitors&color=0e75b6&style=flat" alt="visitors">
 
-<img align="right" width="380" alt="I never said I could code it in one day" src="code-it.png">
+<p align="center">
+  <img width="500" alt="I never said I could code it in one day" src="code-it.png">
+</p>
 
 I'm a **passionate and creative Full Stack web developer** based in
 **Rabat, Morocco**, always curious to learn new technologies.
@@ -18,8 +20,6 @@ database and the REST API all the way to the user interface.
 - 🐳 I ship with **Docker, Jenkins & SonarQube**, in Agile/Scrum teams
 - 🌱 Currently learning: **AI applied to finance**
 - 📫 Let's talk: [terguisalma496@gmail.com](mailto:terguisalma496@gmail.com)
-
-<br clear="right">
 
 #### 🛠️ Technologies
 
@@ -59,10 +59,4 @@ database and the REST API all the way to the user interface.
 
 <p align="center">
   <img src="/github-metrics.svg" alt="GitHub metrics">
-</p>
-
-#### 🧭 Activity overview
-
-<p align="center">
-  <img src="/activity.svg" alt="Activity overview: commits, pull requests, issues, code review">
 </p>
