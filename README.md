@@ -6,14 +6,14 @@
 <img src="https://komarev.com/ghpvc/?username=salma-krm&label=Visitors&color=0e75b6&style=flat" alt="visitors">
 
 <p align="center">
+  <img src="typing.svg" alt="Every great app starts with a single line of code.">
+</p>
+
+<p align="center">
   <img width="500" alt="I never said I could code it in one day" src="code-it.png">
 </p>
 
 ### 🙋‍♀️ About me
-
-<p align="center">
-  <img src="typing.svg" alt="Every great app starts with a single line of code.">
-</p>
 
 I'm a **passionate and creative Full Stack web developer** based in
 **Rabat, Morocco**, always curious to learn new technologies.
