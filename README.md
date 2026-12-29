@@ -55,15 +55,8 @@ database and the REST API all the way to the user interface.
 <img src="https://img.shields.io/badge/UML-2C2255?style=for-the-badge" alt="UML">
 <img src="https://img.shields.io/badge/Merise-5A5A5A?style=for-the-badge" alt="Merise">
 
-#### 📈 GitHub metrics
+#### 📈 GitHub stats
 
 <p align="center">
   <img src="/github-metrics.svg" alt="GitHub metrics">
-</p>
-
-#### 📈 GitHub stats
-
-<p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=salma-krm&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salma-krm&layout=compact&hide_border=true" alt="top languages">
 </p>
