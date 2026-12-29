@@ -5,7 +5,7 @@
 <a href="mailto:terguisalma496@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 <img src="https://komarev.com/ghpvc/?username=salma-krm&label=Visitors&color=0e75b6&style=flat" alt="visitors">
 
-<img align="right" width="380" alt="developer at work" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
+<img align="right" width="380" alt="I never said I could code it in one day" src="code-it.png">
 
 I'm a **passionate and creative Full Stack web developer** based in
 **Rabat, Morocco**, always curious to learn new technologies.
