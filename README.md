@@ -55,6 +55,12 @@ database and the REST API all the way to the user interface.
 <img src="https://img.shields.io/badge/UML-2C2255?style=for-the-badge" alt="UML">
 <img src="https://img.shields.io/badge/Merise-5A5A5A?style=for-the-badge" alt="Merise">
 
+#### 📈 GitHub metrics
+
+<p align="center">
+  <img src="/github-metrics.svg" alt="GitHub metrics">
+</p>
+
 #### 📈 GitHub stats
 
 <p align="left">
