@@ -67,5 +67,10 @@ database and the REST API all the way to the user interface.
 #### 📈 GitHub stats
 
 <p align="center">
+  <a href="https://github.com/pulls?q=author%3Asalma-krm+is%3Apr"><img src="https://img.shields.io/github/issues-search?query=author%3Asalma-krm%20is%3Apr&label=Pull%20requests&style=for-the-badge&logo=github&color=8250df" alt="Pull requests"></a>
+  <img src="https://img.shields.io/github/issues-search?query=author%3Asalma-krm%20is%3Apr%20is%3Amerged&label=Merged&style=for-the-badge&logo=git&logoColor=white&color=2da44e" alt="Merged pull requests">
+</p>
+
+<p align="center">
   <img src="/github-metrics.svg" alt="GitHub metrics">
 </p>
