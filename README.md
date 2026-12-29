@@ -60,3 +60,9 @@ database and the REST API all the way to the user interface.
 <p align="center">
   <img src="/github-metrics.svg" alt="GitHub metrics">
 </p>
+
+#### 🧭 Activity overview
+
+<p align="center">
+  <img src="/activity.svg" alt="Activity overview: commits, pull requests, issues, code review">
+</p>
